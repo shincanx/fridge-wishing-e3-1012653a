@@ -13,23 +13,17 @@ ENTRY_TEXT = (
 )
 
 
-def write_entry(output_dir: str) -> str:
-    """Write the one-line confession to entry.txt inside output_dir.
+def main() -> None:
+    """Write the one-line confession to $MAKEFUN_OUTPUT_DIR/entry.txt.
 
     The gate accepts UTF-8 text of 1 to 160 characters, so refuse to
     write anything outside that window rather than ship a dead entry.
     """
     if not 1 <= len(ENTRY_TEXT) <= 160:
         raise ValueError(f"entry text is {len(ENTRY_TEXT)} characters, gate is 1-160")
-    os.makedirs(output_dir, exist_ok=True)
-    path = os.path.join(output_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8", newline="") as handle:
+    os.makedirs(os.environ["MAKEFUN_OUTPUT_DIR"], exist_ok=True)
+    with open(os.path.join(os.environ["MAKEFUN_OUTPUT_DIR"], "entry.txt"), "w", encoding="utf-8", newline="") as handle:
         handle.write(ENTRY_TEXT)
-    return path
-
-
-def main() -> None:
-    write_entry(os.environ["MAKEFUN_OUTPUT_DIR"])
 
 
 if __name__ == "__main__":
