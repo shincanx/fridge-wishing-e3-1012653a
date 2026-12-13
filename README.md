@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [Your Fridge Light Saw Everything at 3 A.M.](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d).
 
-Bounty: https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d
+Bounty: https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d (https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
 
 The fridge light saw Maya's birthday cake, her name in icing, being
 rescued from sugar one slice at a time, with Dad lined up to take the
